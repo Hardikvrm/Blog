@@ -1,0 +1,96 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f9f9f9;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  background: #4a90e2;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Layout */
+.container {
+  display: flex;
+  margin: 20px;
+  gap: 20px;
+}
+
+/* Sidebar */
+aside {
+  width: 25%;
+  background: #fff;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  height: fit-content;
+}
+
+aside h3 {
+  margin-bottom: 10px;
+  color: #4a90e2;
+}
+
+aside input[type="text"] {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  margin-bottom: 15px;
+}
+
+/* Tags */
+aside div span {
+  display: inline-block;
+  background: #eee;
+  padding: 6px 12px;
+  border-radius: 20px;
+  margin: 4px 4px 0 0;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+aside div span:hover {
+  background: #4a90e2;
+  color: #fff;
+}
+
+/* Main Content */
+main {
+  width: 75%;
+}
+
+/* Blog Posts */
+article {
+  background: #fff;
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+article h2 {
+  color: #4a90e2;
+  margin-bottom: 6px;
+}
+
+article small {
+  color: gray;
+  display: block;
+  margin-bottom: 10px;
+}
+
+article p {
+  font-size: 0.95rem;
+}
